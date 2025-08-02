@@ -1,0 +1,6 @@
+{
+  "name": "Copy of Bách Mật Sáng Thế Giả (devijho) vẫn fix status nhưng sẽ thử cách dùng văn bản thuần",
+  "description": "src: pnduynhan thêm đếm request\n- đã có thuộc tính động cho pc và NPC\n- đặt hạn chế token suy nghĩ và output\n- các thuộc tính tồn tại theo lượt và tiến hóa",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
